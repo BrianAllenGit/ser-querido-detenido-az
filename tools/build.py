@@ -221,8 +221,19 @@ WHO = {
 }
 
 
+FIRRP_FAQ = "https://www.firrp.org/faq/"  # checked 2026-11-29: the FAQ lists (602) 307-1008 with the Phoenix box
+# Our own sentence under a quote (never part of the quoted text). Each entry: (HTML for the page, plain text for NEEDS-NATIVE-READ).
+DOJ_PHONE_NOTE = {
+    "en": ('<a href="%s" rel="noopener noreferrer">FIRRP\'s own website</a> lists this number with its Phoenix address: P.O. Box 32670, Phoenix, AZ 85064.' % FIRRP_FAQ,
+           "FIRRP's own website lists this number with its Phoenix address: P.O. Box 32670, Phoenix, AZ 85064."),
+    "es": ('El <a href="%s" rel="noopener noreferrer">sitio de FIRRP</a> indica este número con su dirección de Phoenix: P.O. Box 32670, Phoenix, AZ 85064.' % FIRRP_FAQ,
+           "El sitio de FIRRP indica este número con su dirección de Phoenix: P.O. Box 32670, Phoenix, AZ 85064."),
+}
+
+
 def quote(lang, key, note=None):
-    """A passage copied word for word from its source, with the credit its terms require."""
+    """A passage copied word for word from its source, with the credit its terms require.
+    note: optional {lang: (html, plain)} for our own sentence, shown directly under the quote box."""
     q = QUOTES[key]
     es = lang == "es"
     link = '<a href="%s" rel="noopener noreferrer">%s</a>' % (E(q["url"], quote=True), E(q["url"]))
@@ -244,9 +255,14 @@ def quote(lang, key, note=None):
     if es:
         SPANISH_UI.append(label)
         SPANISH_UI.append("Fuente: ... Documento: ... Información del gobierno de EE. UU., de dominio público. Leído el ... (aviso de crédito)")
-    extra = '<p class="qnote">%s</p>' % E(note) if note else ""
-    return '<figure class="quote" lang="%s"><p class="qlabel" lang="%s">%s</p>%s<div class="qbody">%s</div><figcaption>%s</figcaption></figure>' % (
-        q["lang"], lang, E(label), extra, q["html"], notice)
+    after = ""
+    if note:
+        note_html, note_plain = note[lang]
+        after = '<p class="qnote" lang="%s">%s</p>' % (lang, note_html)
+        if es:
+            SPANISH_UI.append(note_plain)
+    return '<figure class="quote" lang="%s"><p class="qlabel" lang="%s">%s</p><div class="qbody">%s</div><figcaption>%s</figcaption></figure>%s' % (
+        q["lang"], lang, E(label), q["html"], notice, after)
 
 
 def btn(url, label, cls="primary", lang_attr=""):
@@ -383,7 +399,7 @@ def content(lang):
         tel(lang, "eoir", "Tribunales de inmigración, línea de casos (EOIR)", "Immigration courts, case line (EOIR)"),
         tel(lang, "firrp", "Florence Project, ayuda legal", "Florence Project, legal help"))
     ph += '<details class="srcq"><summary>%s</summary>' % T("Ver el texto oficial de donde salen los números (en inglés)", "See the official text the numbers come from")
-    ph += quote(lang, "ero_phoenix_en") + quote(lang, "eloy_en") + quote(lang, "florence_en") + quote(lang, "eoir_status_en") + quote(lang, "eoir_list_az_en")
+    ph += quote(lang, "ero_phoenix_en") + quote(lang, "eloy_en") + quote(lang, "florence_en") + quote(lang, "eoir_status_en") + quote(lang, "eoir_list_az_en", note=DOJ_PHONE_NOTE)
     ph += '</details>'
     ph += '<div class="calls">%s</div>' % btn(EOIR_LIST_FILE, T("Lista completa de ayuda legal gratis de EOIR (PDF, en inglés)", "Full EOIR list of free legal help (PDF)"), "secondary")
     ph += sources(lang, ["ice_ero", "ice_eloy", "ice_florence", "eoir_status", "eoir_list"])
