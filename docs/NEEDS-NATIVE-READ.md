@@ -5,9 +5,9 @@ Questions for the reader: natural for Mexican and Central American Spanish reade
 
 Also written by us, in `app.js`: the ES page title and description (same strings as the first two items below).
 
-1. Mi familiar fue detenido por ICE: las mejores guías
+1. Mi familiar fue detenido por ICE: guías de organizaciones
 2. Guías ya hechas por organizaciones para familias de personas detenidas por ICE, en español e inglés, a un toque. Con las herramientas oficiales. Sin rastreo.
-3. Ser querido detenido, Arizona: las mejores guías que ya existen, en tu idioma. A loved one was detained by ICE: the best existing guides.
+3. Ser querido detenido, Arizona: guías de organizaciones, en tu idioma. A loved one was detained by ICE: guides from organizations.
 4. Este sitio no tiene analíticas y no guarda nada. Está alojado en GitHub Pages, que puede guardar registros estándar de visitas que nosotros no podemos ver ni controlar. Nosotros no agregamos nada.
 5. Ir al contenido
 6. Ser querido detenido

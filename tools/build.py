@@ -175,11 +175,11 @@ SOURCES = {
 SPANISH_UI = []  # every Spanish string written for this page, for docs/NEEDS-NATIVE-READ.md
 
 TEXT = {
-    "title": "Mi familiar fue detenido por ICE: las mejores guías",
-    "title_en": "A loved one was detained by ICE: the best guides",
+    "title": "Mi familiar fue detenido por ICE: guías de organizaciones",
+    "title_en": "A loved one was detained by ICE: guides from organizations",
     "desc": "Guías ya hechas por organizaciones para familias de personas detenidas por ICE, en español e inglés, a un toque. Con las herramientas oficiales. Sin rastreo.",
     "desc_en": "Guides already made by organizations for families of people detained by ICE, in Spanish and English, one tap away. With the official tools. No tracking.",
-    "imgalt": "Ser querido detenido, Arizona: las mejores guías que ya existen, en tu idioma. A loved one was detained by ICE: the best existing guides.",
+    "imgalt": "Ser querido detenido, Arizona: guías de organizaciones, en tu idioma. A loved one was detained by ICE: guides from organizations.",
 }
 SPANISH_UI += [TEXT["title"], TEXT["desc"], TEXT["imgalt"]]
 
@@ -505,7 +505,7 @@ def page():
 <p class="lead">{lead_en}</p>
 {en}
 </div>
-<section class="panel no-print" id="mas-ayuda"><div class="es"><h2 id="mas-ayuda-h">Más ayuda</h2><p>Otras páginas gratuitas que te pueden servir.</p><div class="calls"><a class="btn secondary" href="https://brianallengit.github.io/conoce-tus-derechos-az/">Conoce tus derechos</a><a class="btn secondary" href="https://brianallengit.github.io/renueva-daca-az/">Renueva tu DACA</a><a class="btn secondary" href="https://brianallengit.github.io/es-real-esta-llamada-az/">¿Es real esta llamada o anuncio?</a><a class="btn secondary" href="https://brianallengit.github.io/">Ayuda en Phoenix: todas las herramientas</a></div></div><div class="en" lang="en"><h2 id="mas-ayuda-h-en">More help</h2><p>Other free pages that may help.</p><div class="calls"><a class="btn secondary" href="https://brianallengit.github.io/conoce-tus-derechos-az/?lang=en"><span lang="en">Know your rights</span></a><a class="btn secondary" href="https://brianallengit.github.io/renueva-daca-az/?lang=en"><span lang="en">Renew your DACA</span></a><a class="btn secondary" href="https://brianallengit.github.io/es-real-esta-llamada-az/?lang=en"><span lang="en">Is this call or ad real?</span></a><a class="btn secondary" href="https://brianallengit.github.io/en/" lang="en">Help in Phoenix: all the tools</a></div></div></section>
+<section class="panel no-print" id="mas-ayuda"><div class="es"><h2 id="mas-ayuda-h">Más ayuda</h2><p>Otras páginas gratuitas que te pueden servir.</p><div class="calls"><a class="btn secondary" href="https://brianallengit.github.io/conoce-tus-derechos-az/">Conoce tus derechos</a><a class="btn secondary" href="https://brianallengit.github.io/renueva-daca-az/">Renueva tu DACA</a><a class="btn secondary" href="https://brianallengit.github.io/es-real-esta-llamada-az/">¿Es real esta llamada o anuncio?</a><a class="btn secondary" href="https://brianallengit.github.io/">Ayuda en Phoenix: todas las herramientas</a></div></div><div class="en" lang="en"><h2 id="mas-ayuda-h-en">More help</h2><p>Other free pages that may help.</p><div class="calls"><a class="btn secondary" href="https://brianallengit.github.io/conoce-tus-derechos-az/?lang=en">Know your rights</a><a class="btn secondary" href="https://brianallengit.github.io/renueva-daca-az/?lang=en">Renew your DACA</a><a class="btn secondary" href="https://brianallengit.github.io/es-real-esta-llamada-az/?lang=en">Is this call or ad real?</a><a class="btn secondary" href="https://brianallengit.github.io/en/" lang="en">Help in Phoenix: all the tools</a></div></div></section>
 </main>
 
 <footer>
