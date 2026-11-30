@@ -378,7 +378,7 @@ def content(lang):
     body += '<p class="hint">%s</p>' % T("Dos de las tres hablan de los niños y del papá o la mamá detenidos. Ninguna dice que la revisó un abogado, y ninguna da permiso de copiar su texto: por eso esta página solo las enlaza.",
                                         "Two of the three are about the children and the detained parent. None says a lawyer reviewed it, and none gives permission to copy its text, so this page only links them.")
     body += sources(lang, ["ffi_resources", "ffi_recursos", "ffi_lost", "firrp_family_" + lang, "firrp_manual_" + lang, "firrp_part3", "wrc_en", "wrc_pdf_" + lang])
-    sec("guides", T("Las mejores guías que ya existen", "The best guides that already exist"), body)
+    sec("guides", T("Guías que ya existen", "Guides that already exist"), body)
 
     # 2. official tools
     t = '<p>%s</p><div class="calls">%s%s%s</div>' % (
@@ -433,7 +433,7 @@ def jsonld_graph():
         "@context": "https://schema.org",
         "@graph": [
             {"@type": "Organization", "@id": SITE_URL + "#org", "name": NAME, "url": SITE_URL, "logo": SITE_URL + "apple-touch-icon.png",
-             "description": "Free, ad-free, zero-tracking page in Spanish and English that links the best existing guides for families of people detained by ICE, and the official U.S. government tools and phone numbers for Arizona."},
+             "description": "Free, ad-free, zero-tracking page in Spanish and English that links existing guides for families of people detained by ICE, and the official U.S. government tools and phone numbers for Arizona."},
             {"@type": "WebSite", "@id": SITE_URL + "#website", "url": SITE_URL, "name": NAME, "description": TEXT["desc"],
              "inLanguage": ["es", "en"], "publisher": {"@id": SITE_URL + "#org"}},
             {"@type": "WebPage", "@id": SITE_URL + "#webpage", "url": SITE_URL, "name": TEXT["title"], "description": TEXT["desc"],
@@ -453,8 +453,8 @@ def page():
                "que nosotros no podemos ver ni controlar. Nosotros no agregamos nada.")
     foot_en = ("This site has no analytics and saves nothing. It is hosted on GitHub Pages, which may keep standard visit logs "
                "that we cannot see or control. We add nothing.")
-    lead_es = "Las mejores guías que ya existen, en tu idioma, a un toque."
-    lead_en = "The best guides that already exist, in your language, one tap away."
+    lead_es = "Guías que ya existen, en tu idioma, a un toque."
+    lead_en = "Guides that already exist, in your language, one tap away."
     SPANISH_UI.extend([foot_es, "Ir al contenido", "Ser querido detenido", "Guías · Arizona", lead_es])
     jsonld = json.dumps(jsonld_graph(), ensure_ascii=False, indent=1).replace("</", "<\\/")
     es_html, en_html = content("es"), content("en")

@@ -12,7 +12,7 @@ Also written by us, in `app.js`: the ES page title and description (same strings
 5. Ir al contenido
 6. Ser querido detenido
 7. Guías · Arizona
-8. Las mejores guías que ya existen, en tu idioma, a un toque.
+8. Guías que ya existen, en tu idioma, a un toque.
 9. Importante
 10. Esta página no escribe consejos: te lleva a guías que ya hicieron organizaciones. No es consejo legal. No guarda ni recoge ningún dato tuyo. Los enlaces te llevan a otros sitios.
 11. No escribimos una guía nueva. Estas ya existen. Ábrelas en tu idioma.
@@ -54,7 +54,7 @@ Also written by us, in `app.js`: the ES page title and description (same strings
 47. Abrir la guía (PDF, inglés)
 48. Página de la guía (en inglés)
 49. Dos de las tres hablan de los niños y del papá o la mamá detenidos. Ninguna dice que la revisó un abogado, y ninguna da permiso de copiar su texto: por eso esta página solo las enlaza.
-50. Las mejores guías que ya existen
+50. Guías que ya existen
 51. Herramientas del gobierno de EE. UU. para buscar a la persona y ver su caso en el tribunal de inmigración.
 52. Abrir el localizador de ICE (ice.gov/locator)
 53. Abrir ACIS en español (tribunales de inmigración)
