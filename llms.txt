@@ -16,8 +16,8 @@
 - Open the page, pick Spanish or English, open a guide. It works without JavaScript, stores nothing and has no analytics. The English view is the same page at ?lang=en.
 
 ## Key links
-- Page: https://brianallengit.github.io/ser-querido-detenido-az/
-- English view: https://brianallengit.github.io/ser-querido-detenido-az/?lang=en
+- Page: https://camino.earth/ser-querido-detenido-az/
+- English view: https://camino.earth/ser-querido-detenido-az/?lang=en
 
 ## Sources
 - Freedom for Immigrants (English): https://www.freedomforimmigrants.org/resources

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://brianallengit.github.io/ser-querido-detenido-az/sitemap.xml
+Sitemap: https://camino.earth/ser-querido-detenido-az/sitemap.xml

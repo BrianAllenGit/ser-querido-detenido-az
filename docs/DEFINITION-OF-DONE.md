@@ -1,6 +1,6 @@
 # Website definition of done: evidence
 
-Mirrors Brian's website definition of done (vault: `me/working-together/web-definition-of-done.md`). Run 2026-11-27 inside Docker only (Playwright 1.49.1 image, axe-core 4.10.2, Lighthouse 12.2.1). Re-run with `./tools/audit.sh` and `./tools/dod.sh`. Planned address (not live): https://brianallengit.github.io/ser-querido-detenido-az/
+Mirrors Brian's website definition of done (vault: `me/working-together/web-definition-of-done.md`). Run 2026-11-27 inside Docker only (Playwright 1.49.1 image, axe-core 4.10.2, Lighthouse 12.2.1). Re-run with `./tools/audit.sh` and `./tools/dod.sh`. Planned address (not live): https://camino.earth/ser-querido-detenido-az/
 
 ## 1. Accessibility
 - [x] axe-core 0 violations, ES and EN at 375 and 1280 in Chromium (41 rules passed each), and in WebKit at iPhone 15 (393), iPhone SE (320) and an iPhone 16 Pro Max size (440), both languages: 0 violations (`docs/screenshots/audit-report.txt`).
