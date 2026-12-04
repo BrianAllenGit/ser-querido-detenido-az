@@ -9,8 +9,8 @@ PASS robots meta
 PASS og:title = Mi familiar fue detenido por ICE: guías de organizaciones
 PASS og:description = Guías ya hechas por organizaciones para familias de personas detenidas
 PASS og:type = website
-PASS og:url = https://brianallengit.github.io/ser-querido-detenido-az/
-PASS og:image = https://brianallengit.github.io/ser-querido-detenido-az/og-image.png
+PASS og:url = https://camino.earth/ser-querido-detenido-az/
+PASS og:image = https://camino.earth/ser-querido-detenido-az/og-image.png
 PASS og:image:alt = Ser querido detenido, Arizona: guías de organizaciones, en tu idioma. 
 PASS og:locale = es_US
 PASS og:locale:alternate = en_US
@@ -46,7 +46,7 @@ PASS JSON-LD @id references resolve
 PASS ItemList of the 3 guides matches the three visible guide cards; no FAQPage
 PASS JSON-LD name/description match visible title/description
 PASS no real name in HTML (apart from the planned github.io host, same as Fresh Start)
-PASS self-test: a personal-name path on the host is not exempt (https://brianallengit.github.io/brian-allen/ still fails)
+PASS self-test: a personal-name path on the host is not exempt (https://camino.earth/brian-allen/ still fails)
 PASS robots.txt allows all and names sitemap
 PASS sitemap.xml loc and alternates
 PASS llms.txt starts with H1
